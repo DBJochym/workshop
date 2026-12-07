@@ -78,10 +78,27 @@ nav:
         - 'OTFG string': 'documentation/Pseudopotentials/otfg_string.md'
       - 'Input Files':
         - 'Cell File':  'documentation/Input_Files/cell_file.md'
-        - 'Param File': 'documentation/Input_Files/param_file.md'
         - 'Cell Keywords': 'documentation/Input_Files/cell_keywords.md'
+        - 'Param File': 'documentation/Input_Files/param_file.md'
+        - 'Param Keywords': 'documentation/Input_Files/param_keywords.md'
       - 'Output Files':
         - 'Output Files': 'documentation/Output_Files/output_files.md'
+        - 'Detailed':
+          - '.*_fmt': 'file-formats/fmt.md'
+          - '.bands': 'file-formats/bands.md'
+          - '.efield': 'file-formats/efield.md'
+          - '.elastic': 'file-formats/elastic.md'
+          - '.epme': 'file-formats/epme.md'
+          - '.geom': 'file-formats/geom.md'
+          - '.hug': 'file-formats/hug.md'
+          - '.md': 'file-formats/md.md'
+          - '.modos_state': 'file-formats/modos_state.md'
+          - '.pes': 'file-formats/pes.md'
+          - '.phonon': 'file-formats/phonon.md'
+          - '.phonon_dos': 'file-formats/phonon_dos.md'
+          - '.tddft': 'file-formats/tddft.md'
+          - '.ts': 'file-formats/ts.md'
+          - '.xrd_sf': 'file-formats/xrd_sf.md'
       - 'Other Codes and Tools':
         - 'Other Codes and Tools': 'documentation/Tools/tools.md'
       - 'Troubleshooting':
@@ -124,6 +141,7 @@ nav:
       - 'Tools':
         - 'Elastic Constants': 'tutorials/Tools/elastic_constants.md'
    - 'Developer':
+      - 'Using AI tools with CASTEP': 'developer/AI_policy.md'
       - 'Using Devel Codes': 'developer/using_devel_codes.md'
       - 'Using trace': 'developer/using_trace.md'
       - 'Adding empirical potentials': 'developer/adding_pair_pots.md'
@@ -133,6 +151,7 @@ nav:
       - 'CI System': 'developer/CI.md'
       - 'Git workflow': 'developer/git_workflow.md'
       - 'Release Procedure': 'developer/release_procedure.md'
+   - 'Contributing to these docs': 'developer/docs_contribution.md'
    - 'Workshop':
       - ' 0 Logging on': 'workshop/00_starting.md'
       - ' 1 First run': 'workshop/first_run.md'
@@ -159,6 +178,7 @@ theme:
     - content.code.annotate
 extra_javascript:
   - https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML
+  - js/filter.js
 markdown_extensions:
   - attr_list
   - admonition
@@ -201,5 +221,5 @@ plugins:
       # `REPO_root` and the `REPO_root/docs` folder, then readthedocs can build
       # the docs (since readthedocs always builds the docs in the `REPO_root`).
       bib_file: refs.bib
-      # default "{number}", to avoid conflict with user-defined footnotes
-      footnote_format: "ref{number}"
+      # default "{key}", to avoid conflict with user-defined footnotes
+      footnote_format: "ref{key}"
