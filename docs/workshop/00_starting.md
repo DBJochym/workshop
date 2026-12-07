@@ -15,7 +15,7 @@ Once the account is authorised, you will recieve and email with a link to login.
 
 You should recieve an email with a link that you can use to connect to the STFC system. Save this email as you will use it to login during the training. 
 
-Select New Workspace and then select CASTEP TRAINING WORKSHOP 2025 and click create workspace. This will generate you a virtual desktop on the STFC cloud service with access to CASTEP.
+Select New Workspace and then select CASTEP TRAINING WORKSHOP 2026 and click create workspace. This will generate you a virtual desktop on the STFC cloud service with access to CASTEP.
 
 ## Connecting to and using the virtual desktop
 
