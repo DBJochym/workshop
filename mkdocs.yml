@@ -170,7 +170,7 @@ nav:
       - '10 Cif2cell': 'workshop/08_cif2cell.md'
       - '11 OTF ML with GAP': 'workshop/10_GAP.md'
       #- '11 Genetic Algorithm': 'workshop/11_GA.md'
-      - 'Timetable': 'workshop/timetable_2025.md'
+      - 'Timetable': 'workshop/timetable_2026.md'
 
 theme:
   name: material
