@@ -127,7 +127,7 @@ INSTRUCTIONS:
 A suitable &#963;<sub>ref</sub> for 1H is 30.97ppm.
 
 
-![Fig2. 1H NMR spectrum of liquid ethanol](../img/nmr_tut2.png){width ="300"}
+![Fig2. 1H NMR spectrum of liquid ethanol](../img/nmr_tut2.png){width="300"}
 <figure fig1>
   <figcaption>Fig2. 1H NMR spectrum of liquid ethanol</figcaption>
 </figure>
@@ -136,17 +136,23 @@ A suitable &#963;<sub>ref</sub> for 1H is 30.97ppm.
 * Fig. 2 shows a modern high-resolution 1H spectrum for liquid ethanol. Note that the peaks are split due to J-coupling - the interaction of the 1H magnetic moments - but let's ignore that for now. The three peaks are roughly at 1.2ppm, 3.7ppm and 5ppm. You should find that your computed values agree for two sites. Do you know why the other site has such a large disagreement with experiment?
 
 
-You can also use the soprano command-line tool to process NMR data from CASTEP. On the VM, go to Applications -> Software -> Soprano to launch a terminal with the correct python environmen loaded. You can then navigate to where your .magres file is and do something like:
+You can also use the Soprano command-line tool to process NMR data from CASTEP. In your regular CASTEP terminal on the VM, install the latest version (including symmetry support for `--reduce`) with:
 
+```bash
+pip install "soprano[spglib]"
 ```
+
+You can then navigate to where your `.magres` file is and run something like:
+
+```bash
 soprano nmr ethanol.magres --references H:30.97 --include MS_shift -g CH3,CH2
 ```
 
-For all the options, do `soprano nmr --help` or look at the [CLI Cookbook](https://jkshenton.github.io/soprano/cli-cookbook.html). This is particularly useful when dealing with large amounts of NMR data. 
+For all the options, run `soprano nmr --help` or look at the [Soprano CLI tutorial](https://ccp-nc.github.io/soprano/tutorials/07-soprano-cli.html). This is particularly useful when dealing with large amounts of NMR data.
 
 
 
-###Example 2 - Diamond
+### Example 2 - Diamond
 
 FILES:
 
@@ -203,7 +209,7 @@ For diamond we will look at 3 different k-points (0,0,0), (½,½,½) (¼,¼,¼).
 Which gives a result closest to the converged answer?
 (as the diamond unit cell is rather small the 1 kpoint answer is not too close to converged. However, the observation holds true for all orthorhombic cells)
 
-##Part 2
+## Part 2
 
 We now look at some more realistic examples.
 
@@ -262,11 +268,11 @@ This result is not fully converged (we will not be testing this in this tutorial
 
 #### Analysing and comparing to experiment
 
-We will now compare these results with experiment. The figure below is an experimental ^17^O NMR spectrum of L-alanine. It shows 2 peaks, which are very broad due to the quadripolar coupling, and overlap.
+We will now compare these results with experiment. The figure below is an experimental ^17^O NMR spectrum of L-alanine. It shows 2 peaks, which are very broad due to the quadrupolar coupling, and overlap.
 
-![Solid-State O17 NMR spectrum of L-alanine"](../img/nmr_tut3.png){width="40%"}
+![Solid-State O17 NMR spectrum of L-alanine](../img/nmr_tut3.png){width="40%"}
 <figure style="display: inline-block;">
-  <figcaption style="text-align: left;">Fig3. Solid-State <sup><small>17</small></sup>O NMR spectrum of L-alanine. (b) is from MAS (magicangle- spinning) (c) is from DOR (double-orientation rotation)</figcaption>
+  <figcaption style="text-align: left;">Fig3. Solid-State <sup><small>17</small></sup>O NMR spectrum of L-alanine. (b) is from MAS (magic-angle spinning) (c) is from DOR (double-orientation rotation)</figcaption>
 </figure>
  The experimental parameters are given in Table 1 below.
  
@@ -283,7 +289,7 @@ We will now compare these results with experiment. The figure below is an experi
 
 
 
-###Example 4 - Silicates Quartz and Cristoballite
+### Example 4 - Silicates: Quartz and Cristobalite
 
 
 #### Input and output files
@@ -305,7 +311,7 @@ magres_task = nmr
 
 The param file is identical to the alanine one above.
 
-For cristoballite we will use the cell file
+For cristobalite we will use the cell file
 
 [crist.cell](../../tutorials/NMR/silicates/crist.cell)
 
@@ -330,13 +336,10 @@ INSTRUCTIONS:
 
 ## Further resources
 
-The Collaborative Computational Project for NMR Crystallography (CCP-NC) has a number of [tools](https://www.ccpnc.ac.uk/software) and [resources](https://www.ccpnc.ac.uk/docs) to help with CASTEP. In addtion is the graphical user interface, MagresView mentioned above, the Soprano python library can be a useful way to analyse CASTEP output. There are NMR-specific tutorials here: <https://jkshenton.github.io/soprano/tutorials/05-nmr.html> and a command line interface for commond NMR tasks with .magres files here: <https://jkshenton.github.io/soprano/tutorials/07-soprano-cli.html>. Soprano is installed on the VM (Applications -> Software -> Soprano).
+The Collaborative Computational Project for NMR Crystallography (CCP-NC) has a number of [tools](https://www.ccpnc.ac.uk/software) and [resources](https://www.ccpnc.ac.uk/docs) to help with CASTEP. In addition to the graphical user interface, [MagresView 2](https://ccp-nc.github.io/magresview-2/), the [Soprano](https://ccp-nc.github.io/soprano/) Python library is a useful way to analyse CASTEP output:
 
-There is also an interactive notebook on the VM under `/shared_materials/magres_analyser.py`. To use this you need to open a terminal on the VM and then run the following two commands:
+* NMR-specific tutorials: [NMR parameters (`05a`)](https://ccp-nc.github.io/soprano/tutorials/05a-nmr-parameters.html), [2D spectra (`05b`)](https://ccp-nc.github.io/soprano/tutorials/05b-nmr-2d-spectra.html), and [tensors & spin systems (`05c`)](https://ccp-nc.github.io/soprano/tutorials/05c-nmr-tensors-spin-systems.html)
+* Command-line interface for common NMR tasks with `.magres` files: [Soprano CLI (`07`)](https://ccp-nc.github.io/soprano/tutorials/07-soprano-cli.html)
+* [Interactive browser-based `.magres` analyser](https://ccp-nc.github.io/soprano/_static/apps/magres_analysis.html) to explore NMR tensor conventions and parameters in your browser (no installation required)
 
-```
-python3.11 -m pip install uv
-uvx marimo run /shared_materials/magres_analyser.py --sandbox
-```
-
-a browser window should open with the notebook. This notebook will allow you to explore different NMR tensor conventions.
+To install the latest version of Soprano (with symmetry support) in your regular CASTEP terminal on the VM, run `pip install "soprano[spglib]"`.

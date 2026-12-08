@@ -54,7 +54,7 @@ magres_task = nmr
 
 This leads to EFG calculations being performed.
 
-alanine.param](alanine/alanine.param)
+[alanine.param](alanine/alanine.param)
 
 You may also want to view the file
 
@@ -220,4 +220,4 @@ Like with alanine, we will compare it to an experimental ^17^O NMR parameter tab
 
 This example is much more straightforward - all the atoms of a certain element are identical.
 
-We are given that a suitable $\sigma_{ref}$ (for oxygen) is 263ppm. Using the equation $\delta_{iso}$=$\sigma_{iso}$ - $\sigma$ - used before in [Example 1](Example_1_-Ethanol.md#equation) - we are able to convert the isometric chemical shielding tensor into a relative chemical shift: O in quartz has a shift of 28.46ppm and in cristobalite it has a shift of 23.53ppm
+We are given that a suitable $\sigma_{\text{ref}}$ (for oxygen) is 263 ppm. Using the equation $\delta_{\text{iso}} = \sigma_{\text{ref}} - \sigma_{\text{iso}}$ (used before in [Example 1](Example_1_-Ethanol.md#equation)), we can convert the isotropic chemical shielding tensor into a relative chemical shift: O in quartz has a shift of 28.46 ppm and in cristobalite it has a shift of 23.53 ppm.
