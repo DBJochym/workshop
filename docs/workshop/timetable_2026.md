@@ -13,7 +13,7 @@ Lunch 1-2pm
 * Wednesday
 	* 9am-10:30am "NMR" Jonathan Yates and Kane Shenton [notes](./files/oxford_nmr_2025.pdf)
 	* 11am-1pm Practical Session
-	* 2-3pm "Phonons and Vibrational Spectra" Phil Hasnip [notes](./files/phonon.pdf)
+	* 2-3pm "Phonons and Vibrational Spectra" Peter Byrne [notes](./files/phonon.pdf)
    	* 3:30-5:30pm Practical Session 
 * Thursday
 	* 9am-9:45am "CASTEP in Parallel" Ben Durham [notes](./files/Parallel_CASTEP___workshop_2025.pdf)
