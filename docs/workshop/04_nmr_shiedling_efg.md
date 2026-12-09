@@ -2,16 +2,16 @@
 
 ## Part 1
 
-We start running castep calculations by looking at two small systems, and examining the issue of "convergence".
+We start running CASTEP calculations by looking at two small systems, and examining the issue of "convergence".
 
-![Fig1. Proton spectrum of ethanol](../img/nmr_tut1.png){width="50%"}
+![Figure 1. Proton spectrum of ethanol](../img/nmr_tut1.png){width="50%"}
 <figure style="display: inline-block;">
-  <figcaption style="text-align: left;">Fig1. Proton spectrum of ethanol</figcaption>
+  <figcaption style="text-align: left;">Figure 1. Proton spectrum of ethanol</figcaption>
 </figure>
 
 The discovery that one could actually see chemical shifts in hydrogen
 spectra was made in 1951 at Stanford University by Packard, Arnold,
-Dharmatti (shown in Fig1.). In this tutorial, we will try to reproduce
+Dharmatti (shown in Figure 1.). In this tutorial, we will try to reproduce
 this result.
 
 
@@ -54,7 +54,7 @@ Look at the [cell](../../documentation/Input_Files/cell_file.md) and [param](../
 
 `task = magres`
 
-Run a standard castep calculation for ethanol. Look at the `ethanol.castep` output file. Towards the end, you should be able to find the isotropic chemical shielding, anisotropy, and asymmetry in a table like this:
+Run a standard CASTEP calculation for ethanol. Look at the `ethanol.castep` output file. Towards the end, you should be able to find the isotropic chemical shielding, anisotropy, and asymmetry in a table like this:
 <a name="ethanol_result"></a>
  ```
  ====================================================================
@@ -127,13 +127,13 @@ INSTRUCTIONS:
 A suitable &#963;<sub>ref</sub> for 1H is 30.97ppm.
 
 
-![Fig2. 1H NMR spectrum of liquid ethanol](../img/nmr_tut2.png){width="300"}
-<figure fig1>
-  <figcaption>Fig2. 1H NMR spectrum of liquid ethanol</figcaption>
+![Figure 2. 1H NMR spectrum of liquid ethanol](../img/nmr_tut2.png){width="300"}
+<figure fig2>
+  <figcaption>Figure 2. 1H NMR spectrum of liquid ethanol</figcaption>
 </figure>
 
 
-* Fig. 2 shows a modern high-resolution 1H spectrum for liquid ethanol. Note that the peaks are split due to J-coupling - the interaction of the 1H magnetic moments - but let's ignore that for now. The three peaks are roughly at 1.2ppm, 3.7ppm and 5ppm. You should find that your computed values agree for two sites. Do you know why the other site has such a large disagreement with experiment?
+* Figure 2 shows a modern high-resolution 1H spectrum for liquid ethanol. Note that the peaks are split due to J-coupling - the interaction of the 1H magnetic moments - but let's ignore that for now. The three peaks are roughly at 1.2ppm, 3.7ppm and 5ppm. You should find that your computed values agree for two sites. Do you know why the other site has such a large disagreement with experiment?
 
 
 You can also use the Soprano command-line tool to process NMR data from CASTEP. In your regular CASTEP terminal on the VM, install the latest version (including symmetry support for `--reduce`) with:
@@ -261,7 +261,7 @@ You may also want to view the file
 
 in Vesta or another software - this allows better examination of features like hydrogen bonding. This is the original file downloaded from the [Cambridge Crystallographic Database](https://www.ccdc.cam.ac.uk/) (and was used to obtain the `alanine.cell` file). The cell structure was obtained experimentally by neutron diffraction.
 
-We will now run castep. The `alanine.castep` output file should
+We will now run CASTEP. The `alanine.castep` output file should
 contain the both the shielding information and two further columns  - $C_Q$ and $Eta$ - these are both there because an EFG calculation was now performed.
 
 This result is not fully converged (we will not be testing this in this tutorial, but feel free to check), but the relative shift between some of the sites is converged (again you may verify that if inclined).
@@ -272,7 +272,7 @@ We will now compare these results with experiment. The figure below is an experi
 
 ![Solid-State O17 NMR spectrum of L-alanine](../img/nmr_tut3.png){width="40%"}
 <figure style="display: inline-block;">
-  <figcaption style="text-align: left;">Fig3. Solid-State <sup><small>17</small></sup>O NMR spectrum of L-alanine. (b) is from MAS (magic-angle spinning) (c) is from DOR (double-orientation rotation)</figcaption>
+  <figcaption style="text-align: left;">Figure 3. Solid-State <sup><small>17</small></sup>O NMR spectrum of L-alanine. (b) is from MAS (magic-angle spinning) (c) is from DOR (double-orientation rotation)</figcaption>
 </figure>
  The experimental parameters are given in Table 1 below.
  
