@@ -7,9 +7,9 @@
 ## Introduction
 The aim of this tutorial is to enable you to compute band structures using CASTEP and introduce you to a few of the tools which allow you to visualise the band structure and density of electronic states computed using CASTEP.  The band structure of metals and semiconductors will be plotted so that you can look at the differences between different types of systems.
 
-First you will look at the CASTEP input files (.cell and .param) used to produce band structure information. 
+First you will look at the CASTEP input files (`.cell` and `.param`) used to produce band structure information. 
 
-Next you will use the perl script dispersion.pl which can be used to take CASTEP output and plot band structure diagrams.
+Next you will use the Perl script dispersion.pl which can be used to take CASTEP output and plot band structure diagrams.
 
 Then you will use orbitals2bands. A tool which provides more information about the orbitals that contribute to different bands in your band structure diagram.
 
@@ -37,7 +37,7 @@ gunzip bandstructure.tgz
 tar -xvf bandstructure.tar 
 ```
 ## Example 1 - Graphite.
-Move into the graphite directory, look at the CASTEP .cell and .param files and notice the differences from the previous single point energy runs.
+Move into the graphite directory, look at the CASTEP `.cell` and `.param` files and notice the differences from the previous single point energy runs.
 
 To the .param file the task (which lets CASTEP know what you want it to do) needs to be changed to:
 ```
@@ -80,7 +80,7 @@ When you view this band structure plot you will notice the bands are coloured fr
 write_orbitals: True
 ```
 
-set in the .param file. This will produce a `graphite.orbitals`. You can then run the `orbitals2bands` tool in the same directory that you ran CASTEP in.
+set in the `.param` file. This will produce a `graphite.orbitals`. You can then run the `orbitals2bands` tool in the same directory that you ran CASTEP in.
 The program `orbitals2bands` overwrites your existing `.bands` file, so it's best to copy it to another file to preserve it
 
 

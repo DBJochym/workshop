@@ -45,6 +45,7 @@ bosonic
 BP86
 broaden/UDSB
 Brommer/M
+Byrne/M
 BZ
 c2x
 castep2fs
@@ -57,6 +58,7 @@ checkpoint/D
 checkpointing
 checksum/S
 Cheng/M
+cif
 Cif2Cell
 CMake
 Cococcioni/M
@@ -174,6 +176,7 @@ LGPL
 librational
 LIBXC/M
 LiquidLib
+LST
 LUMO
 MagresView
 Maillet/M
@@ -188,6 +191,7 @@ mesoscale
 mesoscopic
 metastable
 meV
+MgO
 MGGA
 MHz
 microcanonical
@@ -218,7 +222,7 @@ OCLIMAX
 OEP
 Oganov/M
 OpenMP
-OptaDOS
+OptaDOS/M
 orbitals2bands
 OTF
 OTFG
@@ -247,6 +251,8 @@ PIMD
 plotly
 plottable
 polycrystalline
+polymorph
+polymorphs
 Popescu/M
 porphine
 PostScript
@@ -263,6 +269,7 @@ pseudopotential/S
 PW91
 PyPI
 QMC
+QST
 quadrupole/S
 Quigley/M
 Rahman/M
@@ -329,4 +336,5 @@ XCrysDen
 XDM
 XMGrace
 XtalOPT
+Zincblende
 Zunger/M

@@ -1,8 +1,8 @@
-## Calculation of core-loss spectra for hBN 
+## Calculation of core-loss spectra for h-BN 
 
-We begin by running a CASTEP calculation using the files provided.  Note that we specify a pseudopotential file for one B atom and both N atom, and use an on-the-fly pseudopotential for the other B atom.  This looks a bit weird!  It is simply a way to only compute the EELS for one atomic site (core-loss spectra can only be computed for atoms described by on-the-fly potentials). An h-BN [cell](h-BN.cell) and [param](h-BN.param) file are provided. 
+We begin by running a CASTEP calculation using the files provided.  Note that we specify a pseudopotential file for one B atom and both N atom, and use an on-the-fly pseudopotential for the other B atom.  This looks a bit weird!  It is simply a way to only compute the EELS for one atomic site (core-loss spectra can only be computed for atoms described by on-the-fly potentials). An h-BN [`cell`](h-BN.cell) and [`param`](h-BN.param) file are provided. 
 
-Execute optados using the optados input file provided and the file `hBN_core_edge.dat` will be created. The file contains two columns, the first is the energy and the second is the spectrum. This file contains the following edges:
+Execute OptaDOS using the OptaDOS input file provided and the file `hBN_core_edge.dat` will be created. The file contains two columns, the first is the energy and the second is the spectrum. This file contains the following edges:
 
 ```
 B 1    K1       B:1
@@ -27,7 +27,7 @@ The file `hBN_core_edge.dat` now has three columns. The third column is the broa
 xmgrace hBN_core_edge_broad.agr hBN_core_edge.agr
 ```
 
-Now add some lifetime broadening (look up the meaning of the keywords in the optados user guide)
+Now add some lifetime broadening (look up the meaning of the keywords in the OptaDOS user guide)
 
 ```
 LAI_LORENTZIAN_WIDTH : 0.5
@@ -38,7 +38,7 @@ Now try running CASTEP and OptaDOS to produce a N K-edge
 
 ### Including a core-hole 
 
-First we will include a core-hole on atom B:1.  To do this we add a modified pseudopotential string into the hBN.cell file
+First we will include a core-hole on atom B:1.  To do this we add a modified pseudopotential string into the `hBN.cell` file
 
 ```
 B:1  2|1.2|12|14|16|20:21{1s1.00}(qc=8)
